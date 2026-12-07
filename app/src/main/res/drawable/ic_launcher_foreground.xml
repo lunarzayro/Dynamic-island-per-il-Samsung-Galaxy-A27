@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Black pill (the island) -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M30,42 h48 a12,12 0 0 1 0,24 h-48 a12,12 0 0 1 0,-24 z" />
+    <!-- Camera dot -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M66,54 m-4,0 a4,4 0 1 0 8,0 a4,4 0 1 0 -8,0" />
+    <!-- Small status bar -->
+    <path
+        android:fillColor="#FFB98CFF"
+        android:pathData="M38,52 h14 a2,2 0 0 1 0,4 h-14 a2,2 0 0 1 0,-4 z" />
+</vector>
